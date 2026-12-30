@@ -1,26 +1,36 @@
 # Second Brain Updater
 
-Second Brain Updater connects the `@Obsidian` ChatGPT plugin to user-approved folders in a local Obsidian vault.
+Second Brain Updater is the Obsidian desktop plugin that connects **myObsivault**, the ChatGPT companion, to folders you approve in your local vault.
+
+> [!IMPORTANT]
+> OpenAI is currently reviewing **myObsivault v0.3.8**. You can set up Second Brain Updater in Obsidian now. Pairing has to wait until myObsivault appears in the ChatGPT plugin directory. See [issue #1](https://github.com/alex3l3t33/second-brain-updater-obsidian/issues/1) for the name change and review status.
 
 It can search and read approved notes, analyze relationships among them, preview proposed changes, and apply authorized updates with backups and conflict checks. Note deletion is intentionally unsupported.
 
 ## Requirements
 
 - Obsidian desktop 1.6.0 or later.
-- The `@Obsidian` plugin installed in ChatGPT.
-- A free MyPlusApps account connection through Auth0.
+- For pairing after publication, install **myObsivault** in ChatGPT and connect a free MyPlusApps account through Auth0.
 - Obsidian must be running and connected when ChatGPT accesses the local vault.
 
 This plugin is desktop-only because it runs a loopback-only local bridge and uses desktop networking APIs.
 
 ## Setup
 
+### In Obsidian now
+
 1. Install and enable Second Brain Updater in Obsidian.
 2. Open **Settings → Second Brain Updater**.
 3. Add one vault-relative folder per line under **Allowed folder roots**. Access is denied when no roots are approved.
 4. Keep **Automation policy** set to **Preview only** unless you explicitly want conflict-free scheduled updates inside approved roots.
-5. In ChatGPT, install and connect `@Obsidian`.
-6. Ask `@Obsidian` to create a pairing code, enter it in the Obsidian settings, and select **Pair**.
+
+### In ChatGPT after publication
+
+1. Search the [ChatGPT plugin directory](https://chatgpt.com/plugins) for **myObsivault**, install it, and connect your account.
+2. Select `@myObsivault` in a chat and ask for a pairing code.
+3. Enter the code in **Settings → Second Brain Updater → Pairing code** in Obsidian and select **Pair**.
+
+See the [setup guide](SETUP.md) for a folder example, connection checks, and help with older pairing instructions.
 
 ## Privacy and network disclosure
 
